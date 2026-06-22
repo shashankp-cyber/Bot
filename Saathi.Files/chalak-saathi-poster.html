@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Chalak-Sathi — Poster (A4)</title>
+<style>
+  /* A4 portrait, print-ready. Open in Chrome → Print → Save as PDF. */
+  @page { size: A4 portrait; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; background: #f4f4f4; font-family: "Inter", "Helvetica Neue", Arial, "Noto Sans Devanagari", "Noto Sans Kannada", sans-serif; color: #0c1a2b; }
+
+  .sheet {
+    width: 210mm; height: 297mm; margin: 0 auto; background: #ffffff;
+    position: relative; overflow: hidden;
+    background:
+      radial-gradient(circle at 0% 0%, #e8f5ee 0, transparent 40%),
+      radial-gradient(circle at 100% 100%, #fff7e6 0, transparent 40%),
+      #ffffff;
+  }
+
+  .top-band {
+    background: linear-gradient(135deg, #0a7a3b 0%, #0f8d44 60%, #14a356 100%);
+    color: #fff; padding: 14mm 14mm 10mm; position: relative;
+  }
+  .brand-row { display: flex; align-items: center; gap: 6mm; }
+  .brand-mark {
+    width: 18mm; height: 18mm; border-radius: 50%; background: #ffffff;
+    color: #0a7a3b; display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 10mm; box-shadow: 0 0 0 2mm rgba(255,255,255,0.18);
+  }
+  .brand-name { font-size: 9mm; font-weight: 800; letter-spacing: 0.3mm; line-height: 1; }
+  .brand-tag  { font-size: 4.2mm; opacity: 0.92; margin-top: 1.5mm; font-weight: 500; }
+
+  .headline {
+    margin-top: 8mm; font-size: 13mm; font-weight: 800; line-height: 1.05;
+  }
+  .sub-headline {
+    margin-top: 3mm; font-size: 5.5mm; font-weight: 500; opacity: 0.95;
+  }
+
+  .qr-card {
+    margin: 10mm 14mm 0; background: #ffffff; border: 1.5mm solid #0a7a3b;
+    border-radius: 4mm; padding: 8mm; display: flex; gap: 8mm; align-items: center;
+    box-shadow: 0 2mm 6mm rgba(10, 122, 59, 0.12);
+  }
+  .qr-box { width: 75mm; height: 75mm; flex: 0 0 75mm; background: #fff; padding: 3mm;
+    border: 0.5mm solid #d6e7dd; border-radius: 2mm; }
+  .qr-box img { width: 100%; height: 100%; display: block; }
+  .qr-side h2 { margin: 0 0 3mm 0; font-size: 7.5mm; color: #0a7a3b; }
+  .qr-side p  { margin: 0 0 2mm 0; font-size: 4.5mm; line-height: 1.3; }
+  .qr-side .num { font-size: 6mm; font-weight: 800; letter-spacing: 0.4mm; color: #0c1a2b; margin-top: 3mm; }
+  .qr-side .num small { font-weight: 500; font-size: 3.6mm; color: #4a5b6e; display: block; }
+
+  .languages { margin: 8mm 14mm 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; }
+  .lang-card {
+    background: #fffaf0; border-left: 1.2mm solid #e08a00;
+    padding: 4mm 4mm 4mm 5mm; border-radius: 0 2mm 2mm 0;
+  }
+  .lang-card h3 { margin: 0 0 2mm; font-size: 4.5mm; color: #b46b00; font-weight: 800; }
+  .lang-card p  { margin: 0; font-size: 3.8mm; line-height: 1.35; color: #2a3445; }
+
+  .features { margin: 9mm 14mm 0; }
+  .features h2 { font-size: 6.5mm; margin: 0 0 4mm; color: #0a7a3b; }
+  .feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm 6mm; }
+  .feature {
+    display: flex; gap: 3mm; align-items: flex-start;
+    font-size: 4mm; line-height: 1.3;
+  }
+  .feature .dot {
+    width: 6mm; height: 6mm; flex: 0 0 6mm; border-radius: 50%;
+    background: #0a7a3b; color: #fff; display: flex; align-items: center; justify-content: center;
+    font-size: 3.5mm; font-weight: 800;
+  }
+  .feature b { color: #0c1a2b; }
+  .feature span { color: #364352; }
+
+  .how {
+    margin: 9mm 14mm 0; background: #0c1a2b; color: #fff;
+    border-radius: 3mm; padding: 6mm 7mm; display: flex; gap: 6mm; align-items: center;
+  }
+  .how-step { flex: 1; }
+  .how-step .n { font-size: 8mm; font-weight: 800; color: #14a356; line-height: 1; }
+  .how-step .t { font-size: 4mm; margin-top: 1.5mm; line-height: 1.3; }
+  .how-arrow { font-size: 7mm; color: #14a356; font-weight: 800; }
+
+  .footer {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 6mm 14mm; display: flex; justify-content: space-between; align-items: center;
+    background: #f4f9f6; border-top: 0.4mm solid #d6e7dd;
+    font-size: 3.4mm; color: #4a5b6e;
+  }
+  .footer b { color: #0a7a3b; }
+
+  .free-pill {
+    position: absolute; top: 8mm; right: 8mm;
+    background: #ffd84d; color: #0c1a2b; font-weight: 800;
+    padding: 2.5mm 5mm; border-radius: 999px; font-size: 4.2mm;
+    transform: rotate(8deg); box-shadow: 0 1mm 3mm rgba(0,0,0,0.15);
+  }
+
+  @media screen {
+    body { padding: 20px 0; }
+    .sheet { box-shadow: 0 10px 40px rgba(0,0,0,0.15); }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .sheet { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="free-pill">100% FREE</div>
+
+  <div class="top-band">
+    <div class="brand-row">
+      <div class="brand-mark">च</div>
+      <div>
+        <div class="brand-name">Chalak-Sathi</div>
+        <div class="brand-tag">Driver bhaiyon ka apna WhatsApp dost · ಡ್ರೈವರ್ ಅಣ್ಣಂದಿರ ಸ್ನೇಹಿತ</div>
+      </div>
+    </div>
+
+    <div class="headline">Roz ki kamai,<br/>kharcha, RC — sab<br/>WhatsApp pe.</div>
+    <div class="sub-headline">No app download · No paisa · Sirf WhatsApp pe "Hi" bhejo</div>
+  </div>
+
+  <div class="qr-card">
+    <div class="qr-box">
+      <!-- QR: opens WhatsApp chat with Saathi number, prefilled "Hi" -->
+      <img alt="WhatsApp QR — Chalak Saathi"
+        src="https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=0&ecc=H&data=https%3A%2F%2Fwa.me%2F917204455926%3Ftext%3DHi" />
+    </div>
+    <div class="qr-side">
+      <h2>QR scan karo →<br/>WhatsApp khulega</h2>
+      <p>Apne mobile ka camera kholo, QR pe point karo, aur WhatsApp pe <b>"Hi"</b> bhejo.</p>
+      <p>Saathi turant reply karega — Hindi, Kannada ya English mein.</p>
+      <div class="num">+91 72044 55926
+        <small>Ya seedha WhatsApp pe message karo</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="languages">
+    <div class="lang-card">
+      <h3>हिन्दी</h3>
+      <p>"Hi" bhejo — apni bhasha chuno. Roz ki kamai, kharcha, fuel-bill — sab yaad rakhta hoon.</p>
+    </div>
+    <div class="lang-card">
+      <h3>ಕನ್ನಡ</h3>
+      <p>"Hi" ಕಳಿಸಿ — ಪ್ರತಿದಿನದ ಸಂಪಾದನೆ, ಖರ್ಚು, RC reminder — ಎಲ್ಲಾ WhatsApp-ನಲ್ಲಿ.</p>
+    </div>
+    <div class="lang-card">
+      <h3>English</h3>
+      <p>Send "Hi" — daily earnings, expenses, RC &amp; insurance reminders, all on WhatsApp.</p>
+    </div>
+  </div>
+
+  <div class="features">
+    <h2>Saathi kya karta hai?</h2>
+    <div class="feature-grid">
+      <div class="feature"><div class="dot">₹</div><div><b>Roz ki kamai-kharcha</b><br/><span>Bas WhatsApp pe likho — "1800 mila", "500 fuel" — Saathi sab note karta hai.</span></div></div>
+      <div class="feature"><div class="dot">📷</div><div><b>RC / Insurance photo</b><br/><span>Photo bhejo — expiry yaad rakhta hoon, challan se bachao.</span></div></div>
+      <div class="feature"><div class="dot">⛽</div><div><b>Fuel bill auto-add</b><br/><span>Petrol bill ka photo bhejo — kharche mein apne aap jud jata hai.</span></div></div>
+      <div class="feature"><div class="dot">📊</div><div><b>Hafte ka summary</b><br/><span>Ravivaar ko poori hafte ka hisaab — kitna kamaya, kitna bacha.</span></div></div>
+      <div class="feature"><div class="dot">🔔</div><div><b>RC / PUC reminder</b><br/><span>Time pe yaad dilata hoon — kabhi miss nahi hota.</span></div></div>
+      <div class="feature"><div class="dot">🤝</div><div><b>Bilkul muft</b><br/><span>No fees, no app install, no spam. Sirf bhai jaisi baat.</span></div></div>
+    </div>
+  </div>
+
+  <div class="how">
+    <div class="how-step"><div class="n">1</div><div class="t">QR scan karo</div></div>
+    <div class="how-arrow">→</div>
+    <div class="how-step"><div class="n">2</div><div class="t">WhatsApp pe "Hi" bhejo</div></div>
+    <div class="how-arrow">→</div>
+    <div class="how-step"><div class="n">3</div><div class="t">Bhasha chuno — bas, ho gaya</div></div>
+  </div>
+
+  <div class="footer">
+    <div>Brought to you by <b>CarVach Fleet OS</b> · Yaanpedia Technology Pvt Ltd</div>
+    <div>chalak.app</div>
+  </div>
+</div>
+</body>
+</html>

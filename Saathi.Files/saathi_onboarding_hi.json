@@ -1,0 +1,15 @@
+{
+  "name": "saathi_onboarding",
+  "category": "UTILITY",
+  "language": "hi",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "नमस्ते भाई 🙏 मैं Saathi — तेरा WhatsApp साथी।\n\nरोज़ की कमाई, खर्च, EMI — सब track करूँगा। तू बस ₹ amount भेज दे, मैं summary बना दूँगा।\n\nशुरू करने के लिए 'haan' लिख दे।"
+    },
+    {
+      "type": "FOOTER",
+      "text": "Reply STOP to opt-out"
+    }
+  ]
+}

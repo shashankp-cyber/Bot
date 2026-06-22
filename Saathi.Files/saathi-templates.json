@@ -1,0 +1,201 @@
+[
+  {
+    "name": "saathi_log_reminder_evening",
+    "language": "hi",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "भाई {{1}}, आज का हिसाब बता दे? 2 मिनट लगेगा — कितना कमाया, कितना खर्चा।",
+        "example": { "body_text": [["Ramesh"]] }
+      }
+    ]
+  },
+  {
+    "name": "saathi_log_reminder_evening",
+    "language": "kn",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅಣ್ಣ {{1}}, ಇವತ್ತಿನ ಲೆಕ್ಕ ಹೇಳ್ತೀಯಾ? 2 ನಿಮಿಷ ಸಾಕು — ಎಷ್ಟು ಸಂಪಾದನೆ, ಎಷ್ಟು ಖರ್ಚು.",
+        "example": { "body_text": [["Ramesh"]] }
+      }
+    ]
+  },
+
+  {
+    "name": "saathi_log_reminder_morning",
+    "language": "hi",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सुप्रभात भाई {{1}} ☀️ कल का हिसाब बंद करना है — कल कितना कमाया, कितना खर्चा हुआ?",
+        "example": { "body_text": [["Ramesh"]] }
+      }
+    ]
+  },
+  {
+    "name": "saathi_log_reminder_morning",
+    "language": "kn",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಶುಭೋದಯ ಅಣ್ಣ {{1}} ☀️ ನಿನ್ನೆಯ ಲೆಕ್ಕ ಮುಚ್ಚಬೇಕು — ನಿನ್ನೆ ಎಷ್ಟು ಸಂಪಾದಿಸಿದೆ, ಎಷ್ಟು ಖರ್ಚಾಯಿತು?",
+        "example": { "body_text": [["Ramesh"]] }
+      }
+    ]
+  },
+
+  {
+    "name": "saathi_weekly_summary",
+    "language": "hi",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "भाई {{1}}, पिछले 7 दिन का हिसाब 📒\nकमाई: ₹{{2}}\nखर्चा: ₹{{3}}\nनेट: ₹{{4}}\n{{5}} trips इस हफ्ते। चल, अगला हफ्ता और बढ़िया।",
+        "example": { "body_text": [["Ramesh", "12500", "4200", "8300", "78"]] }
+      }
+    ]
+  },
+  {
+    "name": "saathi_weekly_summary",
+    "language": "kn",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅಣ್ಣ {{1}}, ಕಳೆದ 7 ದಿನದ ಲೆಕ್ಕ 📒\nಸಂಪಾದನೆ: ₹{{2}}\nಖರ್ಚು: ₹{{3}}\nಒಟ್ಟು: ₹{{4}}\n{{5}} trips ಈ ವಾರ. ಮುಂದಿನ ವಾರ ಇನ್ನೂ ಚೆನ್ನಾಗಿ.",
+        "example": { "body_text": [["Ramesh", "12500", "4200", "8300", "78"]] }
+      }
+    ]
+  },
+
+  {
+    "name": "saathi_rc_expiry",
+    "language": "hi",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "भाई {{1}}, गाड़ी का RC {{2}} को expire हो रहा है ({{3}} दिन बाकी)। समय रहते renew करवा ले — challan से बच जाएगा।",
+        "example": { "body_text": [["Ramesh", "12 March 2026", "15"]] }
+      }
+    ]
+  },
+  {
+    "name": "saathi_rc_expiry",
+    "language": "kn",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅಣ್ಣ {{1}}, ಗಾಡಿಯ RC {{2}} ಗೆ expire ಆಗ್ತಿದೆ ({{3}} ದಿನ ಬಾಕಿ). ಸಮಯಕ್ಕೆ renew ಮಾಡಿಸಿಕೋ — challan-ಇಂದ ತಪ್ಪಿಸ್ಕೋಬಹುದು.",
+        "example": { "body_text": [["Ramesh", "12 March 2026", "15"]] }
+      }
+    ]
+  },
+
+  {
+    "name": "saathi_insurance_expiry",
+    "language": "hi",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "भाई {{1}}, गाड़ी का insurance {{2}} को expire हो रहा है ({{3}} दिन बाकी)। आज ही renew करवा ले — एक accident में पूरी जिंदगी का खर्चा बच जाएगा।",
+        "example": { "body_text": [["Ramesh", "20 March 2026", "10"]] }
+      }
+    ]
+  },
+  {
+    "name": "saathi_insurance_expiry",
+    "language": "kn",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅಣ್ಣ {{1}}, ಗಾಡಿಯ insurance {{2}} ಗೆ expire ಆಗ್ತಿದೆ ({{3}} ದಿನ ಬಾಕಿ). ಇವತ್ತೇ renew ಮಾಡಿಸಿಕೋ — ಒಂದು accident-ಇಂದ ಜೀವಮಾನದ ಖರ್ಚು ತಪ್ಪುತ್ತೆ.",
+        "example": { "body_text": [["Ramesh", "20 March 2026", "10"]] }
+      }
+    ]
+  },
+
+  {
+    "name": "saathi_pollution_expiry",
+    "language": "hi",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "भाई {{1}}, गाड़ी का PUC {{2}} को expire हो रहा है ({{3}} दिन बाकी)। ₹100 का काम है — आज ही करवा ले।",
+        "example": { "body_text": [["Ramesh", "9 May 2026", "5"]] }
+      }
+    ]
+  },
+  {
+    "name": "saathi_pollution_expiry",
+    "language": "kn",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅಣ್ಣ {{1}}, ಗಾಡಿಯ PUC {{2}} ಗೆ expire ಆಗ್ತಿದೆ ({{3}} ದಿನ ಬಾಕಿ). ₹100 ಕೆಲಸ — ಇವತ್ತೇ ಮಾಡಿಸಿಕೋ.",
+        "example": { "body_text": [["Ramesh", "9 May 2026", "5"]] }
+      }
+    ]
+  },
+
+  {
+    "name": "saathi_silent_3day",
+    "language": "hi",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "भाई {{1}}, 3 दिन से बात नहीं हुई। सब ठीक है? गाड़ी, तबीयत, घर — सब ठीक चल रहा है?",
+        "example": { "body_text": [["Ramesh"]] }
+      }
+    ]
+  },
+  {
+    "name": "saathi_silent_3day",
+    "language": "kn",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅಣ್ಣ {{1}}, 3 ದಿನದಿಂದ ಮಾತಾಡಿಲ್ಲ. ಎಲ್ಲ ಚೆನ್ನಾಗಿದೆಯಾ? ಗಾಡಿ, ಆರೋಗ್ಯ, ಮನೆ — ಎಲ್ಲ ಸರಿಯಾಗಿದೆಯಾ?",
+        "example": { "body_text": [["Ramesh"]] }
+      }
+    ]
+  },
+
+  {
+    "name": "saathi_milestone",
+    "language": "hi",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "भाई {{1}}, इस महीने ₹{{2}} बचाया तूने 🎯 {{3}} के सपने की तरफ पहला कदम। शाबाश।",
+        "example": { "body_text": [["Ramesh", "3500", "बेटी की पढ़ाई"]] }
+      }
+    ]
+  },
+  {
+    "name": "saathi_milestone",
+    "language": "kn",
+    "category": "UTILITY",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅಣ್ಣ {{1}}, ಈ ತಿಂಗಳು ₹{{2}} ಉಳಿಸಿದೆ 🎯 {{3}} ಕನಸಿನತ್ತ ಮೊದಲ ಹೆಜ್ಜೆ. ಇನ್ನೂ ಹೀಗೆ ಒಳ್ಳೆಯದಾಗಲಿ.",
+        "example": { "body_text": [["Ramesh", "3500", "ಮಗಳ ವಿದ್ಯಾಭ್ಯಾಸ"]] }
+      }
+    ]
+  }
+]

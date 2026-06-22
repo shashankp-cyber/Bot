@@ -1,0 +1,15 @@
+{
+  "name": "saathi_daily_checkin",
+  "category": "UTILITY",
+  "language": "hi",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "🌅 सुबह भाई! आज कितना target है? कमाई शुरू होते ही ₹ amount भेज देना — मैं track कर लूँगा।"
+    },
+    {
+      "type": "FOOTER",
+      "text": "Reply STOP to opt-out"
+    }
+  ]
+}

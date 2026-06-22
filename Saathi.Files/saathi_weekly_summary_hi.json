@@ -1,0 +1,18 @@
+{
+  "name": "saathi_weekly_summary",
+  "category": "UTILITY",
+  "language": "hi",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "📊 हफ़्ते की रिपोर्ट:\n• कमाई: ₹{{1}}\n• खर्च: ₹{{2}}\n• बचत: ₹{{3}}\n\nअगले हफ़्ते भी ऐसे ही चलना भाई! 💪",
+      "example": {
+        "body_text": [["12500", "3200", "9300"]]
+      }
+    },
+    {
+      "type": "FOOTER",
+      "text": "Reply STOP to opt-out"
+    }
+  ]
+}

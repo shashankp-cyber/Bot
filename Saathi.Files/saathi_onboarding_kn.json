@@ -1,0 +1,15 @@
+{
+  "name": "saathi_onboarding",
+  "category": "UTILITY",
+  "language": "kn",
+  "components": [
+    {
+      "type": "BODY",
+      "text": "ನಮಸ್ಕಾರ ಭಾಯಿ 🙏 ನಾನು Saathi — ನಿನ್ನ WhatsApp ಸಹಚರ.\n\nದಿನದ ಕಮಾಯಿ, ಖರ್ಚು, EMI — ಎಲ್ಲಾ track ಮಾಡ್ತೀನಿ. ನೀನು ಕೇವಲ ₹ amount ಕಳುಹಿಸು, ನಾನು summary ಮಾಡಿಕೊಡ್ತೀನಿ.\n\nಶುರು ಮಾಡೋಕೆ 'haan' ಬರೀ."
+    },
+    {
+      "type": "FOOTER",
+      "text": "Reply STOP to opt-out"
+    }
+  ]
+}

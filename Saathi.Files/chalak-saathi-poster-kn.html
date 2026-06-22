@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="kn">
+<head>
+<meta charset="utf-8" />
+<title>Chalak-Sathi — ಪೋಸ್ಟರ್ (A4, ಕನ್ನಡ)</title>
+<style>
+  /* A4 portrait, print-ready. Open in Chrome → Print → Save as PDF (margins: None, background graphics: ON). */
+  @page { size: A4 portrait; margin: 0; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; padding: 0; background: #f4f4f4; font-family: "Noto Sans Kannada", "Inter", "Helvetica Neue", Arial, sans-serif; color: #0c1a2b; }
+
+  .sheet {
+    width: 210mm; height: 297mm; margin: 0 auto; background: #ffffff;
+    position: relative; overflow: hidden;
+    background:
+      radial-gradient(circle at 0% 0%, #e8f5ee 0, transparent 40%),
+      radial-gradient(circle at 100% 100%, #fff7e6 0, transparent 40%),
+      #ffffff;
+  }
+
+  .top-band {
+    background: linear-gradient(135deg, #0a7a3b 0%, #0f8d44 60%, #14a356 100%);
+    color: #fff; padding: 10mm 14mm 8mm; position: relative;
+  }
+  .brand-row { display: flex; align-items: center; gap: 5mm; }
+  .brand-mark {
+    width: 28mm; height: 28mm; border-radius: 50%; background: #ffffff;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 0 0 2mm rgba(255,255,255,0.18);
+    overflow: hidden;
+  }
+  .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .brand-name { font-size: 9mm; font-weight: 800; letter-spacing: 0.3mm; line-height: 1; }
+  .brand-tag  { font-size: 4.6mm; opacity: 0.95; margin-top: 1.5mm; font-weight: 500; }
+
+  .headline {
+    margin-top: 6mm; font-size: 9.8mm; font-weight: 800; line-height: 1.12;
+  }
+  .sub-headline {
+    margin-top: 2.5mm; font-size: 4.6mm; font-weight: 500; opacity: 0.95; line-height: 1.3;
+  }
+
+  .qr-card {
+    margin: 6mm 14mm 0; background: #ffffff; border: 1.2mm solid #0a7a3b;
+    border-radius: 4mm; padding: 5mm; display: flex; gap: 6mm; align-items: center;
+    box-shadow: 0 2mm 6mm rgba(10, 122, 59, 0.12);
+  }
+  .qr-box { width: 58mm; height: 58mm; flex: 0 0 58mm; background: #fff; padding: 2mm;
+    border: 0.5mm solid #d6e7dd; border-radius: 2mm; }
+  .qr-box img { width: 100%; height: 100%; display: block; }
+  .qr-side h2 { margin: 0 0 3mm 0; font-size: 7.2mm; color: #0a7a3b; line-height: 1.2; }
+  .qr-side p  { margin: 0 0 2mm 0; font-size: 4.4mm; line-height: 1.4; }
+  .qr-side .num { font-size: 6mm; font-weight: 800; letter-spacing: 0.4mm; color: #0c1a2b; margin-top: 3mm; font-family: "Inter", Arial, sans-serif; }
+  .qr-side .num small { font-weight: 500; font-size: 3.6mm; color: #4a5b6e; display: block; font-family: "Noto Sans Kannada", sans-serif; }
+
+  .features { margin: 5mm 14mm 0; }
+  .features h2 { font-size: 5.5mm; margin: 0 0 2mm; color: #0a7a3b; }
+  .feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm 6mm; }
+  .feature {
+    display: flex; gap: 3mm; align-items: flex-start;
+    font-size: 3.7mm; line-height: 1.3;
+  }
+  .feature .dot {
+    width: 6.5mm; height: 6.5mm; flex: 0 0 6.5mm; border-radius: 50%;
+    background: #0a7a3b; color: #fff; display: flex; align-items: center; justify-content: center;
+    font-size: 3.5mm; font-weight: 800;
+  }
+  .feature b { color: #0c1a2b; display: block; margin-bottom: 0.5mm; }
+  .feature span { color: #364352; }
+
+  .how {
+    margin: 5mm 14mm 18mm; background: #0c1a2b; color: #fff;
+    border-radius: 3mm; padding: 4mm 6mm; display: flex; gap: 4mm; align-items: center;
+  }
+  .how-step { flex: 1; }
+  .how-step .n { font-size: 7mm; font-weight: 800; color: #14a356; line-height: 1; }
+  .how-step .t { font-size: 3.5mm; margin-top: 1mm; line-height: 1.25; }
+  .how-arrow { font-size: 6mm; color: #14a356; font-weight: 800; }
+
+  .footer {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 4mm 14mm; display: flex; justify-content: space-between; align-items: center;
+    background: #f4f9f6; border-top: 0.4mm solid #d6e7dd;
+    font-size: 3.2mm; color: #4a5b6e;
+  }
+  .footer b { color: #0a7a3b; }
+
+  .free-pill {
+    position: absolute; top: 8mm; right: 8mm;
+    background: #ffd84d; color: #0c1a2b; font-weight: 800;
+    padding: 2.5mm 5mm; border-radius: 999px; font-size: 4.2mm;
+    transform: rotate(8deg); box-shadow: 0 1mm 3mm rgba(0,0,0,0.15);
+  }
+
+  @media screen {
+    body { padding: 20px 0; }
+    .sheet { box-shadow: 0 10px 40px rgba(0,0,0,0.15); }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .sheet { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="free-pill">ಸಂಪೂರ್ಣ ಉಚಿತ</div>
+
+  <div class="top-band">
+    <div class="brand-row">
+      <div class="brand-mark"><img src="assets/chalak-sathi-logo.png" alt="Chalak-Sathi"/></div>
+      <div>
+        <div class="brand-name">Chalak-Sathi</div>
+        <div class="brand-tag">ಡ್ರೈವರ್ ಅಣ್ಣಂದಿರ ಸ್ನೇಹಿತ — WhatsApp-ನಲ್ಲೇ</div>
+      </div>
+    </div>
+
+    <div class="headline">ಪ್ರತಿ ರೂಪಾಯಿ ನಿನ್ನದು ಅಣ್ಣಾ.<br/>ಯಾರೂ ಮೋಸ ಮಾಡದಂತೆ<br/>ಲೆಕ್ಕ ಇಡ್ತೀನಿ.</div>
+    <div class="sub-headline">Platform commission, fuel, challan — ಒಂದು ಪೈಸೆನೂ ಮಿಸ್ ಆಗಲ್ಲ. WhatsApp-ನಲ್ಲಿ "Hi" ಕಳಿಸು. App ಬೇಡ, ದುಡ್ಡು ಬೇಡ.</div>
+  </div>
+
+  <div class="qr-card">
+    <div class="qr-box">
+      <!-- QR opens WhatsApp chat with Saathi number, prefilled "Hi" -->
+      <img alt="WhatsApp QR — Chalak Saathi"
+        src="https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=0&ecc=H&data=https%3A%2F%2Fwa.me%2F917204455926%3Ftext%3DHi" />
+    </div>
+    <div class="qr-side">
+      <h2>QR scan ಮಾಡು →<br/>WhatsApp ತೆರೆಯುತ್ತೆ</h2>
+      <p>ಮೊಬೈಲ್ camera ತೆಗೆದು QR ಮೇಲೆ ಹಿಡಿ. WhatsApp-ನಲ್ಲಿ <b>"Hi"</b> ಕಳಿಸು.</p>
+      <p>Saathi ತಕ್ಷಣ reply ಕೊಡ್ತಾನೆ — ಕನ್ನಡದಲ್ಲೇ.</p>
+      <div class="num">+91 72044 55926
+        <small>ಅಥವಾ ನೇರವಾಗಿ WhatsApp-ನಲ್ಲಿ message ಕಳಿಸು</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="features">
+    <h2>Saathi ಏನು ಮಾಡ್ತಾನೆ?</h2>
+    <div class="feature-grid">
+      <div class="feature"><div class="dot">₹</div><div><b>ದಿನದ ಸಂಪಾದನೆ-ಖರ್ಚು</b><span>WhatsApp-ನಲ್ಲಿ ಬರಿ — "1800 ಸಿಕ್ತು", "500 fuel" — Saathi ಎಲ್ಲಾ ಬರೆದಿಡ್ತಾನೆ.</span></div></div>
+      <div class="feature"><div class="dot">📷</div><div><b>RC / Insurance ಫೋಟೋ</b><span>ಫೋಟೋ ಕಳಿಸು — expiry ನೆನಪಿಡ್ತೀನಿ, challan-ಇಂದ ತಪ್ಪಿಸಬಹುದು.</span></div></div>
+      <div class="feature"><div class="dot">⛽</div><div><b>Fuel bill auto-add</b><span>Petrol bill ಫೋಟೋ ಕಳಿಸು — ಖರ್ಚಿನಲ್ಲಿ ತಾನಾಗಿ ಸೇರ್ತದೆ.</span></div></div>
+      <div class="feature"><div class="dot">📊</div><div><b>ವಾರದ ಲೆಕ್ಕ</b><span>ಭಾನುವಾರ ಪೂರ್ತಿ ವಾರದ ಹಿಸಾಬು — ಎಷ್ಟು ಸಂಪಾದಿಸಿದೆ, ಎಷ್ಟು ಉಳಿತು.</span></div></div>
+      <div class="feature"><div class="dot">🔔</div><div><b>RC / PUC reminder</b><span>Time-ಗೆ ನೆನಪಿಸ್ತೀನಿ — ಯಾವತ್ತೂ miss ಆಗಲ್ಲ.</span></div></div>
+      <div class="feature"><div class="dot">🤝</div><div><b>ಸಂಪೂರ್ಣ ಉಚಿತ</b><span>Fees ಇಲ್ಲ, app install ಬೇಡ, spam ಇಲ್ಲ. ಬರೀ ಅಣ್ಣನ ಹಾಗೆ ಮಾತು.</span></div></div>
+    </div>
+  </div>
+
+  <div class="how">
+    <div class="how-step"><div class="n">1</div><div class="t">QR scan ಮಾಡು</div></div>
+    <div class="how-arrow">→</div>
+    <div class="how-step"><div class="n">2</div><div class="t">WhatsApp-ನಲ್ಲಿ "Hi" ಕಳಿಸು</div></div>
+    <div class="how-arrow">→</div>
+    <div class="how-step"><div class="n">3</div><div class="t">ಶುರು — ಅಷ್ಟೇ!</div></div>
+  </div>
+
+  <div class="footer">
+    <div><b>CarVach Fleet OS</b> ನಿಂದ · Yaanpedia Technology Pvt Ltd</div>
+    <div>chalak.app</div>
+  </div>
+</div>
+</body>
+</html>
